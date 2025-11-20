@@ -1,4 +1,8 @@
 h1{
-    background-color: red;
+    background-color: rgb(25, 5, 173);
     color: white;
+}
+
+p{
+    background-color: aqua;
 }
